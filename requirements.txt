@@ -1,0 +1,17 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+opencv-python
+Pillow
+pytesseract
+torch      
+torchvision
+fastapi
+uvicorn
+flask
+python-multipart
+requests
+notebook
+jupyter
+python-dotenv
